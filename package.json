@@ -1,5 +1,6 @@
 {
   "name": "smart-study-planner",
+  "homepage": "https://swathiramesh24.github.io/Smart_Study_Planner",
   "version": "2.0.0",
   "description": "An intelligent study planner that helps students create optimized study schedules",
   "private": true,
@@ -12,6 +13,8 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "eject": "react-scripts eject"
   },
   "eslintConfig": {
@@ -39,5 +42,8 @@
     "scheduler"
   ],
   "author": "Your Name",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
 }
